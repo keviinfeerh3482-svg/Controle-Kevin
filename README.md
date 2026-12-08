@@ -1,6 +1,6 @@
 [Controle Kevin 2.0.css](https://github.com/user-attachments/files/36058836/Controle.Kevin.2.0.css)
 .controller.xbox {
-    background: url(https://imgur.com/kvbsx0c.png);
+    background: url(https://imgur.com/2v8stDI.png);
     height: 630px;
     width: 750px;
     /*    margin-left: -375px;
