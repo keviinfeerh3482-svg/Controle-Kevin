@@ -1,6 +1,6 @@
-[Controle_Step_2.0.css](https://github.com/user-attachments/files/35542556/Controle_Step_2.0.css)
+[Controle Kevin 2.0.css](https://github.com/user-attachments/files/36058836/Controle.Kevin.2.0.css)
 .controller.xbox {
-    background: url(https://imgur.com/ormL0J4.png);
+    background: url(https://imgur.com/kvbsx0c.png);
     height: 630px;
     width: 750px;
     /*    margin-left: -375px;
@@ -29,7 +29,7 @@
 .xbox .trigger {
     width: 88px;
     height: 121px;
-    background: url(https://imgur.com/2qwwl2B.png);
+    background: url(https://imgur.com/Lebf6bW.png);
     opacity: 0;
 }
 
@@ -46,7 +46,7 @@
 .xbox .bumper {
     width: 170px;
     height: 61px;
-    background: url(https://imgur.com/vWfwIWB.png);
+    background: url(https://imgur.com/PeBoDKS.png);
     opacity: 0;
 }
 
@@ -140,7 +140,7 @@
 
 .xbox .button {
     position: absolute;
-    background: url(https://imgur.com/RpN7eqA.png);
+    background: url(https://imgur.com/RfrBwPb.png);
     width: 48px;
     height: 48px;
 }
@@ -185,7 +185,7 @@
 
 .xbox .stick {
     position: absolute;
-    background: url(https://imgur.com/DObYRVM.png);
+    background: url(https://imgur.com/ATI8bT2.png);
     background-position: -85px 0;
     height: 83px;
     width: 83px;
@@ -214,7 +214,7 @@
 }
 
 .xbox .face {
-    background: url(https://imgur.com/gROrBbe.png);
+    background: url(https://imgur.com/fFN3wvO.png);
     position: absolute;
     opacity: 0;
 }
